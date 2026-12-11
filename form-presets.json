@@ -1,0 +1,1186 @@
+{
+ "updated": "2026-12-11",
+ "exams": [
+  {
+   "id": "ssc-cgl",
+   "name": "SSC CGL / CHSL / MTS / Stenographer / CPO",
+   "region": "Central",
+   "group": "SSC",
+   "year": 2026,
+   "sign": {
+    "w": 709,
+    "h": 236,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "ssc-gd",
+   "name": "SSC GD Constable (BSF/CISF/CRPF/ITBP/SSB/AR/SSF/NCB)",
+   "region": "Central",
+   "group": "SSC",
+   "year": 2026,
+   "sign": {
+    "w": 709,
+    "h": 236,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "ssc-selection-post",
+   "name": "SSC Selection Post (Phase XIII/XIV)",
+   "region": "Central",
+   "group": "SSC",
+   "year": 2026,
+   "sign": {
+    "w": 709,
+    "h": 236,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "delhi-police-ssc",
+   "name": "Delhi Police Constable / Head Constable / SI (via SSC)",
+   "region": "Delhi",
+   "group": "Police",
+   "year": 2026,
+   "sign": {
+    "w": 709,
+    "h": 236,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "upsc-cse",
+   "name": "UPSC Civil Services (and other UPSC exams on new portal)",
+   "region": "Central",
+   "group": "UPSC",
+   "year": 2026,
+   "photo": {
+    "w": 350,
+    "h": 350,
+    "min": 20,
+    "max": 200
+   },
+   "sign": {
+    "w": 350,
+    "h": 350,
+    "min": 20,
+    "max": 100
+   },
+   "pdf": {
+    "min": 20,
+    "max": 300
+   }
+  },
+  {
+   "id": "ibps-po",
+   "name": "IBPS PO / MT and IBPS SO",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "ibps-clerk",
+   "name": "IBPS Clerk (CSA)",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "ibps-rrb",
+   "name": "IBPS RRB Officer Scale I/II/III and Office Assistant",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "sbi-po",
+   "name": "SBI PO",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "sbi-clerk",
+   "name": "SBI Clerk (Junior Associate)",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "rbi-assistant",
+   "name": "RBI Assistant / RBI Grade B / RBI Office Attendant",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "fci",
+   "name": "FCI Category II/III (Manager, AG-III)",
+   "region": "Central",
+   "group": "Other",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "esic",
+   "name": "ESIC UDC / SSO / MTS / Steno",
+   "region": "Central",
+   "group": "Other",
+   "year": 2025,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "decl": {
+    "w": 800,
+    "h": 400,
+    "dpi": 200,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "rrb-ntpc",
+   "name": "RRB NTPC Graduate / Undergraduate",
+   "region": "Central",
+   "group": "Railway",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "dpi": 100,
+    "min": 30,
+    "max": 49
+   },
+   "pdf": {
+    "min": 0,
+    "max": 400
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "rrb-group-d",
+   "name": "RRB Group D (Level 1)",
+   "region": "Central",
+   "group": "Railway",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "dpi": 100,
+    "min": 30,
+    "max": 49
+   },
+   "pdf": {
+    "min": 0,
+    "max": 400
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "rrb-alp",
+   "name": "RRB ALP / Technician",
+   "region": "Central",
+   "group": "Railway",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "dpi": 100,
+    "min": 30,
+    "max": 49
+   },
+   "pdf": {
+    "min": 0,
+    "max": 400
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "rrb-je",
+   "name": "RRB JE / DMS / CMA",
+   "region": "Central",
+   "group": "Railway",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "dpi": 100,
+    "min": 30,
+    "max": 49
+   },
+   "pdf": {
+    "min": 0,
+    "max": 400
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "india-post-gds",
+   "name": "India Post GDS (BPM/ABPM/Dak Sevak)",
+   "region": "Central",
+   "group": "Other",
+   "year": 2026,
+   "photo": {
+    "w": 320,
+    "h": 400,
+    "min": 30,
+    "max": 50
+   },
+   "sign": {
+    "w": 300,
+    "h": 120,
+    "min": 18,
+    "max": 20
+   }
+  },
+  {
+   "id": "agniveer-army",
+   "name": "Indian Army Agniveer (CEE)",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 20
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 5,
+    "max": 10
+   }
+  },
+  {
+   "id": "agniveer-vayu",
+   "name": "IAF Agniveervayu",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 45,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "min": 10,
+    "max": 50
+   },
+   "notes": "Photo with a black slate showing your name and date."
+  },
+  {
+   "id": "agniveer-navy",
+   "name": "Indian Navy Agniveer SSR / MR",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "crpf-own",
+   "name": "CRPF direct recruitment (HC Ministerial, Tradesmen etc.)",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 50,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 50,
+    "max": 100
+   }
+  },
+  {
+   "id": "bsf-own",
+   "name": "BSF direct recruitment (HC RO/RM, Tradesmen)",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50
+   }
+  },
+  {
+   "id": "cisf-own",
+   "name": "CISF direct recruitment (HC Min/Sports, Constable Tradesmen)",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 472,
+    "h": 236,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "neet-ug",
+   "name": "NEET-UG (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 4,
+    "max": 30
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "min": 10,
+    "max": 200
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   },
+   "notes": "Name and date must be printed below the photo."
+  },
+  {
+   "id": "neet-ug-postcard",
+   "name": "NEET-UG (NTA) · Postcard 4×6 in",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2026,
+   "photo": {
+    "w": 1200,
+    "h": 1800,
+    "min": 10,
+    "max": 200
+   },
+   "notes": "Name and date must be printed below the photo."
+  },
+  {
+   "id": "jee-main",
+   "name": "JEE Main (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "cuet-ug",
+   "name": "CUET-UG (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2026,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 30
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "ugc-net",
+   "name": "UGC-NET / CSIR-NET (NTA)",
+   "region": "Central",
+   "group": "Teaching",
+   "year": 2026,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 30
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "ctet",
+   "name": "CTET (CBSE)",
+   "region": "Central",
+   "group": "Teaching",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   }
+  },
+  {
+   "id": "kvs-nvs",
+   "name": "KVS / NVS Teaching and Non-teaching (CBSE-run)",
+   "region": "Central",
+   "group": "Teaching",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50
+   }
+  },
+  {
+   "id": "aiims-norcet",
+   "name": "AIIMS NORCET (Nursing Officer)",
+   "region": "Central",
+   "group": "Other",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "drdo-ceptam",
+   "name": "DRDO CEPTAM (STA-B / Technician-A / Admin)",
+   "region": "Central",
+   "group": "Other",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "isro",
+   "name": "ISRO ICRB / centre Technician-B, Technical Assistant, Assistant/UDC",
+   "region": "Central",
+   "group": "Other",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 50
+   }
+  },
+  {
+   "id": "up-police-constable",
+   "name": "UP Police Constable (UPPRPB)",
+   "region": "UP",
+   "group": "Police",
+   "year": 2026,
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 30,
+    "max": 50
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "up-police-si",
+   "name": "UP Police SI / ASI (UPPRPB)",
+   "region": "UP",
+   "group": "Police",
+   "year": 2026,
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 30,
+    "max": 50
+   },
+   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+  },
+  {
+   "id": "upsssc-pet",
+   "name": "UPSSSC PET and UPSSSC recruitments (Junior Assistant, VDO, Lekhpal etc.)",
+   "region": "UP",
+   "group": "UP",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   }
+  },
+  {
+   "id": "uppsc",
+   "name": "UPPSC PCS / RO-ARO / other UPPSC (OTR)",
+   "region": "UP",
+   "group": "UP",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "uptet",
+   "name": "UPTET (UPESSC)",
+   "region": "UP",
+   "group": "Teaching",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 30,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "up-super-tet",
+   "name": "UP Super TET / Special TET / TGT-PGT (UPESSC)",
+   "region": "UP",
+   "group": "Teaching",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 30,
+    "max": 300
+   },
+   "sign": {
+    "w": 140,
+    "h": 110,
+    "min": 10,
+    "max": 200
+   }
+  },
+  {
+   "id": "dsssb",
+   "name": "DSSSB (TGT/PGT/PRT, Delhi subordinate services, District Court)",
+   "region": "Delhi",
+   "group": "Other",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 40
+   }
+  },
+  {
+   "id": "bpsc-cce",
+   "name": "BPSC Combined Competitive Exam (71st/72nd CCE)",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2026,
+   "photo": {
+    "w": 250,
+    "h": 250,
+    "min": 10,
+    "max": 25
+   },
+   "sign": {
+    "w": 220,
+    "h": 100,
+    "min": 10,
+    "max": 15,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "bpsc-tre",
+   "name": "BPSC TRE 4.0 Teacher Recruitment (also Head Teacher, AE etc.)",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2026,
+   "photo": {
+    "w": 250,
+    "h": 250,
+    "min": 10,
+    "max": 25
+   },
+   "sign": {
+    "w": 220,
+    "h": 100,
+    "min": 10,
+    "max": 15,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "bssc-inter",
+   "name": "BSSC Inter Level (10+2)",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "bssc-graduate",
+   "name": "BSSC Graduate Level (CGL-4) and other BSSC",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "csbc-constable",
+   "name": "CSBC Bihar Police Constable",
+   "region": "Bihar",
+   "group": "Police",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 15,
+    "max": 25
+   },
+   "sign": {
+    "w": 400,
+    "h": 150,
+    "min": 15,
+    "max": 25,
+    "sub": "2 files: Hindi + English"
+   }
+  },
+  {
+   "id": "csbc-driver",
+   "name": "CSBC Driver Constable / Constable (Operator) / Fireman / Prohibition Constable",
+   "region": "Bihar",
+   "group": "Police",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 15,
+    "max": 25
+   },
+   "sign": {
+    "w": 400,
+    "h": 150,
+    "min": 15,
+    "max": 25,
+    "sub": "2 files: Hindi + English"
+   }
+  },
+  {
+   "id": "bpssc-si",
+   "name": "BPSSC Bihar Police SI / Sergeant / ASI / Prohibition SI",
+   "region": "Bihar",
+   "group": "Police",
+   "year": 2025,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "bihar-stet",
+   "name": "Bihar STET (BSEB)",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 80,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 50,
+    "max": 200
+   }
+  },
+  {
+   "id": "bihar-deled",
+   "name": "Bihar D.El.Ed Joint Entrance (BSEB)",
+   "region": "Bihar",
+   "group": "Bihar",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50
+   }
+  },
+  {
+   "id": "bihar-bceceb",
+   "name": "BCECEB ITICAT / DCECE (Polytechnic) / BCECE / other BCECEB",
+   "region": "Bihar",
+   "group": "Entrance",
+   "year": 2026,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "pdf-200",
+   "name": "Up to 200 KB",
+   "region": "Common",
+   "group": "Common",
+   "pdf": {
+    "min": 0,
+    "max": 200
+   }
+  },
+  {
+   "id": "pdf-500",
+   "name": "Up to 500 KB",
+   "region": "Common",
+   "group": "Common",
+   "pdf": {
+    "min": 0,
+    "max": 500
+   }
+  },
+  {
+   "id": "pdf-1mb",
+   "name": "Up to 1 MB",
+   "region": "Common",
+   "group": "Common",
+   "pdf": {
+    "min": 50,
+    "max": 1000
+   }
+  },
+  {
+   "id": "pdf-2mb",
+   "name": "Up to 2 MB",
+   "region": "Common",
+   "group": "Common",
+   "pdf": {
+    "min": 50,
+    "max": 2000
+   }
+  }
+ ]
+}
