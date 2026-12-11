@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-11T14:00",
  "exams": [
   {
    "id": "ssc-cgl",
@@ -14,7 +14,8 @@
     "min": 10,
     "max": 20
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 84
   },
   {
    "id": "ssc-gd",
@@ -29,7 +30,8 @@
     "min": 10,
     "max": 20
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 90
   },
   {
    "id": "ssc-selection-post",
@@ -44,7 +46,8 @@
     "min": 10,
     "max": 20
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 79
   },
   {
    "id": "delhi-police-ssc",
@@ -59,7 +62,8 @@
     "min": 10,
     "max": 20
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 72
   },
   {
    "id": "upsc-cse",
@@ -82,7 +86,8 @@
    "pdf": {
     "min": 20,
     "max": 300
-   }
+   },
+   "pop": 70
   },
   {
    "id": "ibps-po",
@@ -115,7 +120,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 67
   },
   {
    "id": "ibps-clerk",
@@ -148,7 +154,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 75
   },
   {
    "id": "ibps-rrb",
@@ -181,7 +188,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 79
   },
   {
    "id": "sbi-po",
@@ -214,7 +222,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 69
   },
   {
    "id": "sbi-clerk",
@@ -247,7 +256,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 78
   },
   {
    "id": "rbi-assistant",
@@ -280,7 +290,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 61
   },
   {
    "id": "fci",
@@ -313,7 +324,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 58
   },
   {
    "id": "esic",
@@ -346,7 +358,8 @@
     "dpi": 200,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 61
   },
   {
    "id": "rrb-ntpc",
@@ -371,7 +384,10 @@
     "min": 0,
     "max": 400
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 99,
+   "open": "2026-10-08",
+   "close": "2026-11-15"
   },
   {
    "id": "rrb-group-d",
@@ -396,7 +412,8 @@
     "min": 0,
     "max": 400
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 100
   },
   {
    "id": "rrb-alp",
@@ -421,7 +438,8 @@
     "min": 0,
     "max": 400
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 78
   },
   {
    "id": "rrb-je",
@@ -446,7 +464,8 @@
     "min": 0,
     "max": 400
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 71
   },
   {
    "id": "india-post-gds",
@@ -465,7 +484,8 @@
     "h": 120,
     "min": 18,
     "max": 20
-   }
+   },
+   "pop": 84
   },
   {
    "id": "agniveer-army",
@@ -484,7 +504,8 @@
     "h": 177,
     "min": 5,
     "max": 10
-   }
+   },
+   "pop": 73
   },
   {
    "id": "agniveer-vayu",
@@ -510,7 +531,8 @@
     "min": 10,
     "max": 50
    },
-   "notes": "Photo with a black slate showing your name and date."
+   "notes": "Photo with a black slate showing your name and date.",
+   "pop": 65
   },
   {
    "id": "agniveer-navy",
@@ -529,7 +551,8 @@
     "h": 177,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 54
   },
   {
    "id": "crpf-own",
@@ -548,7 +571,8 @@
     "h": 177,
     "min": 50,
     "max": 100
-   }
+   },
+   "pop": 49
   },
   {
    "id": "bsf-own",
@@ -567,7 +591,8 @@
     "h": 177,
     "min": 10,
     "max": 50
-   }
+   },
+   "pop": 49
   },
   {
    "id": "cisf-own",
@@ -588,7 +613,8 @@
     "dpi": 300,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 54
   },
   {
    "id": "neet-ug",
@@ -618,7 +644,8 @@
     "min": 50,
     "max": 300
    },
-   "notes": "Name and date must be printed below the photo."
+   "notes": "Name and date must be printed below the photo.",
+   "pop": 81
   },
   {
    "id": "neet-ug-postcard",
@@ -632,7 +659,8 @@
     "min": 10,
     "max": 200
    },
-   "notes": "Name and date must be printed below the photo."
+   "notes": "Name and date must be printed below the photo.",
+   "pop": 80
   },
   {
    "id": "jee-main",
@@ -657,7 +685,10 @@
    "pdf": {
     "min": 50,
     "max": 300
-   }
+   },
+   "pop": 74,
+   "open": "2026-10-24",
+   "close": "2026-11-22"
   },
   {
    "id": "cuet-ug",
@@ -680,7 +711,8 @@
    "pdf": {
     "min": 50,
     "max": 300
-   }
+   },
+   "pop": 74
   },
   {
    "id": "ugc-net",
@@ -703,7 +735,10 @@
    "pdf": {
     "min": 50,
     "max": 300
-   }
+   },
+   "pop": 70,
+   "open": "2026-10-08",
+   "close": "2026-10-28"
   },
   {
    "id": "ctet",
@@ -724,7 +759,8 @@
     "dpi": 300,
     "min": 10,
     "max": 30
-   }
+   },
+   "pop": 82
   },
   {
    "id": "kvs-nvs",
@@ -743,7 +779,8 @@
     "h": 177,
     "min": 10,
     "max": 50
-   }
+   },
+   "pop": 72
   },
   {
    "id": "aiims-norcet",
@@ -769,7 +806,8 @@
     "h": 240,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 42
   },
   {
    "id": "drdo-ceptam",
@@ -790,7 +828,8 @@
     "dpi": 300,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 58
   },
   {
    "id": "isro",
@@ -803,7 +842,8 @@
     "h": 531,
     "min": 10,
     "max": 50
-   }
+   },
+   "pop": 40
   },
   {
    "id": "up-police-constable",
@@ -817,7 +857,10 @@
     "min": 30,
     "max": 50
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 90,
+   "open": "2026-12-11",
+   "close": "2027-01-10"
   },
   {
    "id": "up-police-si",
@@ -831,7 +874,10 @@
     "min": 30,
     "max": 50
    },
-   "notes": "Photo is taken live on the portal; only the signature is uploaded."
+   "notes": "Photo is taken live on the portal; only the signature is uploaded.",
+   "pop": 76,
+   "open": "2026-12-05",
+   "close": "2027-01-04"
   },
   {
    "id": "upsssc-pet",
@@ -852,7 +898,8 @@
     "dpi": 300,
     "min": 5,
     "max": 20
-   }
+   },
+   "pop": 82
   },
   {
    "id": "uppsc",
@@ -872,7 +919,10 @@
     "h": 60,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 63,
+   "open": "2026-10-26",
+   "close": "2026-11-26"
   },
   {
    "id": "uptet",
@@ -892,7 +942,10 @@
     "h": 177,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 80,
+   "open": "2026-11-24",
+   "close": "2026-12-23"
   },
   {
    "id": "up-super-tet",
@@ -911,7 +964,10 @@
     "h": 110,
     "min": 10,
     "max": 200
-   }
+   },
+   "pop": 67,
+   "open": "2026-09-16",
+   "close": "2026-11-11"
   },
   {
    "id": "dsssb",
@@ -931,7 +987,8 @@
     "h": 60,
     "min": 10,
     "max": 40
-   }
+   },
+   "pop": 61
   },
   {
    "id": "bpsc-cce",
@@ -952,7 +1009,8 @@
     "max": 15,
     "sub": "2 files: Hindi + English"
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 60
   },
   {
    "id": "bpsc-tre",
@@ -973,7 +1031,10 @@
     "max": 15,
     "sub": "2 files: Hindi + English"
    },
-   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload.",
+   "pop": 67,
+   "open": "2026-09-25",
+   "close": "2026-11-02"
   },
   {
    "id": "bssc-inter",
@@ -994,7 +1055,8 @@
     "dpi": 300,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 87
   },
   {
    "id": "bssc-graduate",
@@ -1015,7 +1077,8 @@
     "dpi": 300,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 65
   },
   {
    "id": "csbc-constable",
@@ -1036,7 +1099,8 @@
     "min": 15,
     "max": 25,
     "sub": "2 files: Hindi + English"
-   }
+   },
+   "pop": 77
   },
   {
    "id": "csbc-driver",
@@ -1057,7 +1121,8 @@
     "min": 15,
     "max": 25,
     "sub": "2 files: Hindi + English"
-   }
+   },
+   "pop": 49
   },
   {
    "id": "bpssc-si",
@@ -1078,7 +1143,8 @@
     "dpi": 300,
     "min": 10,
     "max": 20
-   }
+   },
+   "pop": 63
   },
   {
    "id": "bihar-stet",
@@ -1098,7 +1164,8 @@
     "h": 177,
     "min": 50,
     "max": 200
-   }
+   },
+   "pop": 54
   },
   {
    "id": "bihar-deled",
@@ -1118,7 +1185,10 @@
     "h": 177,
     "min": 10,
     "max": 50
-   }
+   },
+   "pop": 63,
+   "open": "2026-12-01",
+   "close": "2026-12-16"
   },
   {
    "id": "bihar-bceceb",
@@ -1140,7 +1210,8 @@
     "max": 50,
     "sub": "2 files: Hindi + English"
    },
-   "notes": "Photo holding a placard with your name and date."
+   "notes": "Photo holding a placard with your name and date.",
+   "pop": 58
   },
   {
    "id": "pdf-200",
@@ -1180,6 +1251,1140 @@
    "pdf": {
     "min": 50,
     "max": 2000
+   }
+  },
+  {
+   "id": "jee-advanced",
+   "name": "JEE Advanced (IIT)",
+   "region": "Central",
+   "group": "Engineering",
+   "year": 2027,
+   "pop": 48,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   }
+  },
+  {
+   "id": "neet-pg",
+   "name": "NEET-PG (NBEMS)",
+   "region": "Central",
+   "group": "Medical",
+   "year": 2027,
+   "pop": 51,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 200,
+    "min": 10,
+    "max": 80
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 200,
+    "min": 20,
+    "max": 80
+   },
+   "thumb": {
+    "w": 413,
+    "h": 177,
+    "dpi": 200,
+    "min": 10,
+    "max": 80
+   }
+  },
+  {
+   "id": "cuet-pg",
+   "name": "CUET-PG (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 60,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 30
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "nift",
+   "name": "NIFT Entrance (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 24,
+   "open": "2026-10-16",
+   "close": "2026-11-24",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   }
+  },
+  {
+   "id": "nchm-jee",
+   "name": "NCHM JEE (Hotel Management, NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 15,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 30
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "clat",
+   "name": "CLAT (Consortium of NLUs)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 39,
+   "open": "2026-08-03",
+   "close": "2026-10-31",
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "ailet",
+   "name": "AILET (NLU Delhi)",
+   "region": "Delhi",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 22,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 1024
+   },
+   "sign": {
+    "w": 709,
+    "h": 354,
+    "dpi": 300,
+    "min": 5,
+    "max": 1024
+   }
+  },
+  {
+   "id": "upsc-nda",
+   "name": "UPSC NDA & NA (I) 2027",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2027,
+   "pop": 61,
+   "open": "2026-12-02",
+   "close": "2026-12-22",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 200
+   },
+   "sign": {
+    "w": 500,
+    "h": 350,
+    "min": 20,
+    "max": 100,
+    "sub": "3 signatures"
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "upsc-cds",
+   "name": "UPSC CDS (I) 2027",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2027,
+   "pop": 54,
+   "open": "2026-12-02",
+   "close": "2026-12-22",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 200
+   },
+   "sign": {
+    "w": 500,
+    "h": 350,
+    "min": 20,
+    "max": 100,
+    "sub": "3 signatures"
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "afcat",
+   "name": "IAF AFCAT 01/2027",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2027,
+   "pop": 52,
+   "open": "2026-11-12",
+   "close": "2026-12-11",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "icar-aieea",
+   "name": "ICAR AIEEA PG / AICE-JRF/SRF PhD (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2026,
+   "pop": 24,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 4,
+    "max": 30
+   }
+  },
+  {
+   "id": "gate",
+   "name": "GATE 2027 (IIT Madras)",
+   "region": "Central",
+   "group": "Engineering",
+   "year": 2027,
+   "pop": 69,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 5,
+    "max": 600
+   },
+   "sign": {
+    "w": 500,
+    "h": 160,
+    "min": 3,
+    "max": 300
+   }
+  },
+  {
+   "id": "cat",
+   "name": "CAT (IIMs)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2026,
+   "pop": 54,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 80
+   },
+   "sign": {
+    "w": 945,
+    "h": 413,
+    "dpi": 300,
+    "min": 20,
+    "max": 80
+   }
+  },
+  {
+   "id": "nata",
+   "name": "NATA (CoA, architecture)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 40,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 4,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 1,
+    "max": 30
+   }
+  },
+  {
+   "id": "jnvst-6",
+   "name": "Navodaya JNVST Class 6",
+   "region": "Central",
+   "group": "School",
+   "year": 2027,
+   "pop": 82,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "jnvst-9",
+   "name": "Navodaya Lateral Entry Class 9 / 11",
+   "region": "Central",
+   "group": "School",
+   "year": 2027,
+   "pop": 49,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   }
+  },
+  {
+   "id": "aissee",
+   "name": "Sainik School AISSEE (NTA)",
+   "region": "Central",
+   "group": "School",
+   "year": 2027,
+   "pop": 49,
+   "open": "2026-11-03",
+   "close": "2026-12-05",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "thumb": {
+    "w": 413,
+    "h": 177,
+    "min": 10,
+    "max": 50
+   },
+   "pdf": {
+    "min": 50,
+    "max": 300
+   }
+  },
+  {
+   "id": "nmms",
+   "name": "NMMS Scholarship Exam (state SCERT)",
+   "region": "Central",
+   "group": "Scholarship",
+   "year": 2027,
+   "pop": 70,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "cmat",
+   "name": "CMAT 2027 (NTA)",
+   "region": "Central",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 36,
+   "open": "2026-11-23",
+   "close": "2026-12-20",
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 10,
+    "max": 30
+   }
+  },
+  {
+   "id": "bcece",
+   "name": "BCECE (BCECEB - Pharmacy/Agri/Vet UG)",
+   "region": "Bihar",
+   "group": "Entrance",
+   "year": 2027,
+   "pop": 31,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "dcece-pe",
+   "name": "DCECE PE/PPE (Bihar Polytechnic & Part-time)",
+   "region": "Bihar",
+   "group": "Polytechnic",
+   "year": 2027,
+   "pop": 52,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "dcece-pm",
+   "name": "DCECE PM/PMM (Bihar Paramedical)",
+   "region": "Bihar",
+   "group": "Nursing",
+   "year": 2027,
+   "pop": 45,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "bihar-iticat",
+   "name": "Bihar ITICAT (ITI admission, BCECEB)",
+   "region": "Bihar",
+   "group": "ITI",
+   "year": 2027,
+   "pop": 58,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "bihar-bsc-nursing",
+   "name": "Bihar B.Sc Nursing / GNM / ANM (BCECEB)",
+   "region": "Bihar",
+   "group": "Nursing",
+   "year": 2027,
+   "pop": 31,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "bihar-poly-le",
+   "name": "Bihar Polytechnic / B.Tech Lateral Entry (BCECE-LE)",
+   "region": "Bihar",
+   "group": "Polytechnic",
+   "year": 2027,
+   "pop": 33,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "bihar-ugeac",
+   "name": "Bihar UGEAC (B.Tech counselling via JEE Main rank)",
+   "region": "Bihar",
+   "group": "Engineering",
+   "year": 2027,
+   "pop": 24,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 20,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Photo holding a placard with your name and date."
+  },
+  {
+   "id": "bihar-bed-cet",
+   "name": "Bihar B.Ed CET (LNMU/state nodal univ.)",
+   "region": "Bihar",
+   "group": "Teaching",
+   "year": 2027,
+   "pop": 51,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   }
+  },
+  {
+   "id": "simultala",
+   "name": "BSEB Simultala Awasiya Vidyalaya Class 6",
+   "region": "Bihar",
+   "group": "School",
+   "year": 2027,
+   "pop": 31,
+   "photo": {
+    "w": 354,
+    "h": 425,
+    "dpi": 300,
+    "min": 40,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "bihar-medhasoft",
+   "name": "Bihar Medhasoft (CM Balak/Balika Protsahan, Kanya Utthan, Post-matric)",
+   "region": "Bihar",
+   "group": "Scholarship",
+   "year": 2027,
+   "pop": 70,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 400
+   }
+  },
+  {
+   "id": "jeecup",
+   "name": "UP Polytechnic JEECUP 2027",
+   "region": "UP",
+   "group": "Polytechnic",
+   "year": 2027,
+   "pop": 60,
+   "open": "2026-12-01",
+   "close": "2027-04-20",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 16,
+    "max": 199
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 16,
+    "max": 199
+   }
+  },
+  {
+   "id": "up-bed-jee",
+   "name": "UP B.Ed JEE",
+   "region": "UP",
+   "group": "Teaching",
+   "year": 2026,
+   "pop": 56,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 25,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 20
+   }
+  },
+  {
+   "id": "up-cnet",
+   "name": "UP CNET (ABVMU B.Sc/M.Sc/Post-basic Nursing)",
+   "region": "UP",
+   "group": "Nursing",
+   "year": 2026,
+   "pop": 40,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 50,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 50,
+    "max": 200
+   }
+  },
+  {
+   "id": "up-iti",
+   "name": "UP ITI Admission (SCVTUP)",
+   "region": "UP",
+   "group": "ITI",
+   "year": 2026,
+   "pop": 61,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 50
+   }
+  },
+  {
+   "id": "uptac",
+   "name": "UPTAC (AKTU B.Tech/B.Pharm/MBA counselling)",
+   "region": "UP",
+   "group": "Engineering",
+   "year": 2026,
+   "pop": 40,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "up-deled",
+   "name": "UP D.El.Ed (BTC) Admission",
+   "region": "UP",
+   "group": "Teaching",
+   "year": 2026,
+   "pop": 58,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   }
+  },
+  {
+   "id": "up-paramedical",
+   "name": "UP Paramedical / GNM (ABVMU UPGET, UPSMF)",
+   "region": "UP",
+   "group": "Nursing",
+   "year": 2026,
+   "pop": 40,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 50,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 50,
+    "max": 200
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "up-scholarship",
+   "name": "UP Scholarship (Pre/Post-matric, Dashmottar)",
+   "region": "UP",
+   "group": "Scholarship",
+   "year": 2026,
+   "pop": 93,
+   "open": "2026-07-22",
+   "close": "2026-11-13",
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 5,
+    "max": 20
+   }
+  },
+  {
+   "id": "mp-pat-ppt",
+   "name": "MP PAT / PPT (MPESB)",
+   "region": "Other states",
+   "group": "MP Entrance",
+   "year": 2026,
+   "pop": 24,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 200
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "rajasthan-ptet",
+   "name": "Rajasthan PTET (B.Ed)",
+   "region": "Other states",
+   "group": "Rajasthan Teaching",
+   "year": 2026,
+   "pop": 60,
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "min": 50,
+    "max": 100
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "min": 20,
+    "max": 50
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "min": 20,
+    "max": 50
+   }
+  },
+  {
+   "id": "jceceb",
+   "name": "Jharkhand JCECEB (PECE, Nursing, Polytechnic)",
+   "region": "Other states",
+   "group": "Jharkhand Entrance",
+   "year": 2026,
+   "pop": 40,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 100
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "wbjee",
+   "name": "WBJEE",
+   "region": "Other states",
+   "group": "West Bengal Engineering",
+   "year": 2026,
+   "pop": 43,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 200
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 4,
+    "max": 30
+   }
+  },
+  {
+   "id": "mht-cet",
+   "name": "MHT CET (Maharashtra CET Cell)",
+   "region": "Other states",
+   "group": "Maharashtra Engineering",
+   "year": 2026,
+   "pop": 66,
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 20,
+    "max": 5000
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   }
+  },
+  {
+   "id": "bpsc-aedo",
+   "name": "BPSC Assistant Education Development Officer (AEDO)",
+   "region": "Bihar",
+   "group": "Teaching",
+   "year": 2026,
+   "pop": 54,
+   "open": "2026-12-01",
+   "close": "2026-12-31",
+   "photo": {
+    "w": 250,
+    "h": 250,
+    "min": 10,
+    "max": 25
+   },
+   "sign": {
+    "w": 220,
+    "h": 100,
+    "min": 10,
+    "max": 15,
+    "sub": "2 files: Hindi + English"
+   },
+   "notes": "Portal also takes a live photo; keep this file ready if it asks for upload."
+  },
+  {
+   "id": "coast-guard-ac",
+   "name": "Indian Coast Guard Assistant Commandant (CGCAT 01/2028)",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2026,
+   "pop": 31,
+   "open": "2026-12-14",
+   "close": "2026-12-27",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "rbi-grade-a",
+   "name": "RBI Officers Grade A (Legal/Specialist)",
+   "region": "Central",
+   "group": "Bank",
+   "year": 2026,
+   "pop": 31,
+   "open": "2026-12-04",
+   "close": "2026-12-24",
+   "photo": {
+    "w": 200,
+    "h": 230,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   },
+   "sign": {
+    "w": 140,
+    "h": 60,
+    "dpi": 200,
+    "min": 10,
+    "max": 20
+   },
+   "thumb": {
+    "w": 240,
+    "h": 240,
+    "dpi": 200,
+    "min": 20,
+    "max": 50
+   }
+  },
+  {
+   "id": "uksssc-constable",
+   "name": "UKSSSC Constable & Other Posts",
+   "region": "Other states",
+   "group": "Uttarakhand Police",
+   "year": 2026,
+   "pop": 49,
+   "open": "2026-12-08",
+   "close": "2026-12-30",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "assam-rifles-rally",
+   "name": "Assam Rifles Technical & Tradesman Rally",
+   "region": "Central",
+   "group": "Defence",
+   "year": 2026,
+   "pop": 40,
+   "open": "2026-11-15",
+   "close": "2026-12-14",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "atal-awasiya",
+   "name": "UP Atal Awasiya Vidyalaya Class 6 & 9 Admission",
+   "region": "UP",
+   "group": "School",
+   "year": 2027,
+   "pop": 31,
+   "open": "2026-11-20",
+   "close": "2027-01-05",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "dpi": 300,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
+   },
+   "notes": "Size not confirmed yet. Check your form before uploading."
+  },
+  {
+   "id": "upsssc-lower-pcs",
+   "name": "UPSSSC 10+2 Inter Level Lower PCS (Mains)",
+   "region": "UP",
+   "group": "SSC",
+   "year": 2026,
+   "pop": 67,
+   "open": "2026-11-10",
+   "close": "2026-12-01",
+   "photo": {
+    "w": 413,
+    "h": 531,
+    "min": 10,
+    "max": 50
+   },
+   "sign": {
+    "w": 413,
+    "h": 177,
+    "dpi": 300,
+    "min": 5,
+    "max": 20
    }
   }
  ]
